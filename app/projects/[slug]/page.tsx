@@ -1,3 +1,4 @@
+import FavoriteButton from "./favorite-button";
 import { notFound } from "next/navigation";
 import { getProject, projects } from "@/lib/projects";
 import Link from "next/link";
@@ -38,6 +39,7 @@ if (slug === "broken") {
       <p className="mt-2">
         {project.description}
       </p>
+      <FavoriteButton />
 
       <Link
         href="/projects"
