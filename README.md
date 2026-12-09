@@ -52,3 +52,18 @@ The loading.tsx appears while the project page is loading. The error.tsx appears
 ### 3. Why must error.tsx start with "use client"?
 
 We use "use client" because error.tsx needs client-side features like button clicks and retry functions.
+
+
+## Lab 3 - Searchable Projects Page
+
+### 1. Which of your files are Client Components, and why?
+
+The `searchable-projects.tsx` and `favorite-button.tsx` files are Client Components. They need "use client" because they use useState and handle user interactions like searching and clicking the favorite button.
+
+### 2. Why is your /projects page not a Client Component?
+
+The `app/projects/page.tsx` is a Server Component because it only gets the project data and displays the search component. It does not need useState or browser interactions.
+
+### 3. How does the list get from the server page to the search box?
+
+The server page imports the projects from `lib/projects.ts` and passes them to the SearchableProjects component using the `projects` prop. The search component then filters the list based on the text entered by the user.
